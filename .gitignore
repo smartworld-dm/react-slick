@@ -11,5 +11,5 @@ lib
 .idea
 dist
 yarn.lock
-.vscode
 exampleslib
+config.bat
