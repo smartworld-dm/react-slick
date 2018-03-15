@@ -8,8 +8,8 @@
     "lib"
   ],
   "scripts": {
-    "start": "gulp server",
-    "build": "gulp clean && gulp sass && gulp copy && webpack",
+    "start": "node init && gulp server",
+    "build": "node init && gulp clean && gulp sass && gulp copy && webpack",
     "prepublish": "babel ./src --out-dir ./lib && gulp dist",
     "test": "jest",
     "test:watch": "jest --watch",
